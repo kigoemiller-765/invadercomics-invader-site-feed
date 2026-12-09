@@ -14,11 +14,11 @@
   },
   "ticker": [
     ">> THE INVASION HAS BEGUN!",
+    "OUT NOW: FIELD GUIDE TO LEGENDARY CREATURES #1",
     "OUT NOW: FIRST WAVE TP VOL 02",
     "OUT NOW: THIS LAND IS OLD AND DARK #2",
     "OUT NOW: THE WITCHMASTER OF NORWAY TP",
     "OUT NOW: DEVIL'S CLASS #1",
-    "COMING: FIELD GUIDE TO LEGENDARY CREATURES #1 :: DEC 9",
     "COMING: NOSFERATU: BEHIND THE HORROR AND DEATH TP :: DEC 16",
     "COMING: THE NAUGHTY LIST #1 :: DEC 23",
     "COMING: THIS LAND IS OLD AND DARK #3 :: JAN 20",
@@ -27,19 +27,14 @@
   ],
   "terminal": [
     {
+      "t": "FIELD GUIDE TO LEGENDARY CREATURES #1",
+      "d": "out now",
+      "u": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast"
+    },
+    {
       "t": "FIRST WAVE TP VOL 02",
       "d": "out now",
       "u": "https://www.invadercomics.com/store/p/first-wave-vol-2"
-    },
-    {
-      "t": "THIS LAND IS OLD AND DARK #2",
-      "d": "out now",
-      "u": "https://www.invadercomics.com/store/p/this-land-is-old-and-dark-2"
-    },
-    {
-      "t": "FIELD GUIDE TO LEGENDARY CREATURES #1",
-      "d": "dec 9",
-      "u": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast"
     },
     {
       "t": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
@@ -64,6 +59,43 @@
   ],
   "grid": [
     {
+      "title": "FIELD GUIDE TO LEGENDARY CREATURES OF THE UNITED STATES #1 (OF 4): THE NORTHEAST",
+      "creators": [
+        {
+          "n": "michael perkins"
+        },
+        {
+          "n": "asher benson"
+        },
+        {
+          "n": "pete collins"
+        }
+      ],
+      "date": "out now · released Dec 9 · $3.99",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0978.jpg",
+      "link": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast",
+      "source": "cover :: lunar 0926MP0978",
+      "activity": "2026-12-09"
+    },
+    {
+      "title": "FIRST WAVE TP VOL 02",
+      "creators": [
+        {
+          "n": "invader anthology"
+        },
+        {
+          "n": "michael nelsen (cover)"
+        }
+      ],
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0979.jpg",
+      "link": "https://www.invadercomics.com/store/p/first-wave-vol-2",
+      "source": "cover :: lunar 0926MP0979",
+      "activity": "2026-11-25",
+      "date": "out now · released Nov 25 · $6.99"
+    },
+    {
       "title": "INVADER COMICS PRESENTS EVOCATION #1",
       "creators": [
         {
@@ -84,43 +116,6 @@
       "activity": "2026-11-21"
     },
     {
-      "title": "FIRST WAVE TP VOL 02",
-      "creators": [
-        {
-          "n": "invader anthology"
-        },
-        {
-          "n": "michael nelsen (cover)"
-        }
-      ],
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0979.jpg",
-      "link": "https://www.invadercomics.com/store/p/first-wave-vol-2",
-      "source": "cover :: lunar 0926MP0979",
-      "activity": "2026-11-25",
-      "date": "out now · released Nov 25 · $6.99"
-    },
-    {
-      "title": "FIELD GUIDE TO LEGENDARY CREATURES OF THE UNITED STATES #1 (OF 4): THE NORTHEAST",
-      "creators": [
-        {
-          "n": "michael perkins"
-        },
-        {
-          "n": "asher benson"
-        },
-        {
-          "n": "pete collins"
-        }
-      ],
-      "date": "in shops Dec 9 · $3.99",
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0978.jpg",
-      "link": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast",
-      "source": "cover :: lunar 0926MP0978",
-      "activity": "2026-11-19"
-    },
-    {
       "title": "THIS LAND IS OLD AND DARK #3",
       "creators": [
         {
@@ -138,6 +133,25 @@
       "link": "https://www.invadercomics.com/store/p/this-land-is-old-and-dark-3",
       "source": "cover :: lunar 1026MP1036",
       "activity": "2026-11-02"
+    },
+    {
+      "title": "THIS LAND IS OLD AND DARK #2",
+      "creators": [
+        {
+          "n": "ryan crowe",
+          "u": "https://www.instagram.com/doctorcrowe/"
+        },
+        {
+          "n": "abel garcia",
+          "u": "https://abelgrc78.artstation.com/"
+        }
+      ],
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0826MP1119.jpg",
+      "link": "https://www.invadercomics.com/store/p/this-land-is-old-and-dark-2",
+      "source": "cover :: lunar 0826MP1119",
+      "activity": "2026-10-28",
+      "date": "out now · released Oct 28"
     },
     {
       "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
@@ -320,7 +334,7 @@
       "activity": "2026-10-26"
     },
     {
-      "section": "incoming",
+      "section": "out",
       "title": "FIELD GUIDE TO LEGENDARY CREATURES OF THE UNITED STATES #1 (OF 4): THE NORTHEAST",
       "genres": [
         "horror",
@@ -337,14 +351,14 @@
           "n": "pete collins"
         }
       ],
-      "date": "in shops Dec 9 · $3.99 · 28pg (1 of 4)",
+      "date": "out now · released Dec 9 · $3.99 · 28pg (1 of 4)",
       "color": "yellow",
       "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0978.jpg",
       "link": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast",
-      "cta": "PREORDER AT THE INVADER STORE ↗",
+      "cta": "BUY AT THE INVADER STORE ↗",
       "source": "cover :: lunar 0926MP0978",
       "desc": "A new four-issue field guide to the monsters of American folklore, kicking off in the Northeast. Written by Michael Perkins with art by Asher Benson and Pete Collins.",
-      "activity": "2026-11-19"
+      "activity": "2026-12-09"
     },
     {
       "section": "out",
