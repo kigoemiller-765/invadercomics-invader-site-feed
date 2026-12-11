@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "d": "2026-09-18",
@@ -680,6 +680,13 @@
       "title": "American Nature Comic News Extravaganza #16",
       "url": "https://americannaturecomics.substack.com/p/american-nature-comic-news-extravaganza-673",
       "q": "Notes that The Digger “sold SO WELL” it went to a second printing, introducing Invader as a Massive Indies publisher."
+    },
+    {
+      "d": "2025-10-02",
+      "outlet": "Tripwire Magazine",
+      "title": "Invader Comics Pulls Out The Big Guns For Their Move To Lunar With Jimmie Robinson’s Artillery",
+      "url": "https://tripwiremagazine.co.uk/headlines/invader-comics-pulls-out-the-big-guns-for-their-move-to-lunar-with-jimmie-robinsons-artillery/",
+      "q": "Covers Invader's move to Lunar Distribution, led by Jimmie Robinson's AI heist series ARTillery #1."
     }
   ]
 }
