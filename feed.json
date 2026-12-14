@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "campaign": {
-    "state": "live",
+    "state": "none",
     "title": "THE DIGGER: EYES OF THE DEVIL",
     "sub": "collected trade + TTRPG",
     "desc": "The smash indie hit collected into a single trade paperback, plus a TTRPG. An evil Indiana Jones adventure from T.S. Luther and Sam Gudilin. Live now on Kickstarter: back it before it ends.",
@@ -10,7 +10,7 @@
     "img": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
     "launch": "",
     "end": "2026-12-14T00:00:00-05:00",
-    "pct": 102
+    "pct": 107
   },
   "ticker": [
     ">> THE INVASION HAS BEGUN!",
@@ -207,6 +207,13 @@
     }
   ],
   "carousel": [
+    {
+      "status": "● FUNDED :: Dec 13",
+      "title": "THE DIGGER: EYES OF THE DEVIL",
+      "desc": "The smash indie hit from T.S. Luther and Sam Gudilin collected into one trade paperback, plus a two-player TTRPG. Funded on Kickstarter at 107%.",
+      "img": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
+      "url": "https://www.kickstarter.com/projects/invader/the-digger-eyes-of-the-devil-collected-trade-and-ttrpg"
+    },
     {
       "status": "● FUNDED :: TP in shops now",
       "title": "ARTILLERY",
