@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "campaign": {
     "state": "none",
     "title": "THE DIGGER: EYES OF THE DEVIL",
@@ -10,22 +10,28 @@
     "img": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
     "launch": "",
     "end": "2026-12-14T00:00:00-05:00",
-    "pct": 107
+    "pct": 117
   },
   "ticker": [
     ">> THE INVASION HAS BEGUN!",
+    "OUT NOW: NOSFERATU: BEHIND THE HORROR AND DEATH TP",
     "OUT NOW: FIELD GUIDE TO LEGENDARY CREATURES #1",
     "OUT NOW: FIRST WAVE TP VOL 02",
     "OUT NOW: THIS LAND IS OLD AND DARK #2",
     "OUT NOW: THE WITCHMASTER OF NORWAY TP",
     "OUT NOW: DEVIL'S CLASS #1",
-    "COMING: NOSFERATU: BEHIND THE HORROR AND DEATH TP :: DEC 16",
     "COMING: INVADER COMICS PRESENTS: THE NAUGHTY LIST #1 :: DEC 23",
     "COMING: THIS LAND IS OLD AND DARK #3 :: JAN 20",
     "COMING: EVOCATION #1 :: FOC JAN 4 :: IN SHOPS FEB 24",
+    "COMING: THE DIGGER: EYES OF THE DEVIL TP :: FOC FEB 1 :: IN SHOPS MAR 31",
     "PROTECT. YOUR. SHELVES."
   ],
   "terminal": [
+    {
+      "t": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
+      "d": "out now",
+      "u": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel"
+    },
     {
       "t": "FIELD GUIDE TO LEGENDARY CREATURES #1",
       "d": "out now",
@@ -35,11 +41,6 @@
       "t": "FIRST WAVE TP VOL 02",
       "d": "out now",
       "u": "https://www.invadercomics.com/store/p/first-wave-vol-2"
-    },
-    {
-      "t": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
-      "d": "dec 16",
-      "u": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel"
     },
     {
       "t": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
@@ -55,9 +56,48 @@
       "t": "EVOCATION #1",
       "d": "feb 24",
       "u": "https://www.invadercomics.com/store/p/evocation-1"
+    },
+    {
+      "t": "THE DIGGER: EYES OF THE DEVIL TP",
+      "d": "mar 31",
+      "u": "https://www.lunardistribution.com/home/search?term=digger"
     }
   ],
   "grid": [
+    {
+      "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
+      "creators": [
+        {
+          "n": "marco fontanili",
+          "u": "https://www.instagram.com/marcofontanili.art/"
+        }
+      ],
+      "date": "out now · released Dec 16 · $22.99",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1020.jpg",
+      "contain": true,
+      "link": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel",
+      "source": "cover :: lunar 1026MP1020",
+      "activity": "2026-12-16"
+    },
+    {
+      "title": "THE DIGGER: EYES OF THE DEVIL TP",
+      "creators": [
+        {
+          "n": "t.s. luther"
+        },
+        {
+          "n": "sam gudilin"
+        }
+      ],
+      "date": "FOC Feb 1 · in shops Mar 31",
+      "color": "magenta",
+      "cover": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
+      "contain": true,
+      "link": "https://www.lunardistribution.com/home/search?term=digger",
+      "source": "cover :: kickstarter art (lunar code pending)",
+      "activity": "2026-12-15"
+    },
     {
       "title": "FIELD GUIDE TO LEGENDARY CREATURES OF THE UNITED STATES #1 (OF 4): THE NORTHEAST",
       "creators": [
@@ -154,22 +194,6 @@
       "date": "out now · released Oct 28"
     },
     {
-      "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
-      "creators": [
-        {
-          "n": "marco fontanili",
-          "u": "https://www.instagram.com/marcofontanili.art/"
-        }
-      ],
-      "date": "in shops Dec 16 · $22.99",
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1020.jpg",
-      "contain": true,
-      "link": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel",
-      "source": "cover :: lunar 1026MP1020",
-      "activity": "2026-10-26"
-    },
-    {
       "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1 (OF 4)",
       "creators": [
         {
@@ -185,32 +209,13 @@
       "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
       "source": "cover :: lunar 1026MP1017",
       "activity": "2026-10-26"
-    },
-    {
-      "title": "WITCHMASTER OF NORWAY TP",
-      "creators": [
-        {
-          "n": "keith foster",
-          "u": "https://www.keithrfoster.com/"
-        },
-        {
-          "n": "marco fontanili",
-          "u": "https://www.instagram.com/marcofontanili.art/"
-        }
-      ],
-      "date": "out now · released Oct 14",
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/0826MP1134.jpg",
-      "link": "https://www.invadercomics.com/store/p/witchmasterofnorway",
-      "source": "cover :: lunar 0826MP1134",
-      "activity": "2026-10-14"
     }
   ],
   "carousel": [
     {
       "status": "● FUNDED :: Dec 13",
       "title": "THE DIGGER: EYES OF THE DEVIL",
-      "desc": "The smash indie hit from T.S. Luther and Sam Gudilin collected into one trade paperback, plus a two-player TTRPG. Funded on Kickstarter at 107%.",
+      "desc": "The smash indie hit from T.S. Luther and Sam Gudilin collected into one trade paperback, plus a two-player TTRPG. Funded on Kickstarter at 117%.",
       "img": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
       "url": "https://www.kickstarter.com/projects/invader/the-digger-eyes-of-the-devil-collected-trade-and-ttrpg"
     },
@@ -244,6 +249,30 @@
     }
   ],
   "releases": [
+    {
+      "section": "incoming",
+      "title": "THE DIGGER: EYES OF THE DEVIL TP",
+      "genres": [
+        "weird"
+      ],
+      "creators": [
+        {
+          "n": "t.s. luther"
+        },
+        {
+          "n": "sam gudilin"
+        }
+      ],
+      "date": "FOC Feb 1 · in shops Mar 31",
+      "color": "magenta",
+      "cover": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
+      "contain": true,
+      "link": "https://www.lunardistribution.com/home/search?term=digger",
+      "cta": "FOC Feb 1 — ORDER VIA LUNAR ↗",
+      "source": "cover :: kickstarter art (lunar code pending)",
+      "desc": "T.S. Luther and Sam Gudilin's sold-out pulp horror miniseries, an evil Indiana Jones adventure, collected into a single trade paperback. Funded on Kickstarter in December 2026; comic shops order through Lunar by February 1.",
+      "activity": "2026-12-15"
+    },
     {
       "section": "incoming",
       "title": "INVADER COMICS PRESENTS EVOCATION #1",
@@ -319,7 +348,7 @@
       "activity": "2026-10-26"
     },
     {
-      "section": "incoming",
+      "section": "out",
       "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
       "genres": [
         "horror"
@@ -330,15 +359,15 @@
           "u": "https://www.instagram.com/marcofontanili.art/"
         }
       ],
-      "date": "in shops Dec 16 · $22.99 · 176pg TP",
+      "date": "out now · released Dec 16 · $22.99 · 176pg TP",
       "color": "yellow",
       "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1020.jpg",
       "contain": true,
       "link": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel",
-      "cta": "PREORDER AT THE INVADER STORE ↗",
+      "cta": "BUY AT THE INVADER STORE ↗",
       "source": "cover :: lunar 1026MP1020",
       "desc": "Marco Fontanili's illustrated history of the German Expressionist classic: its birth, its near destruction, and its resurrection, told across 176 pages in a sideways format.",
-      "activity": "2026-10-26"
+      "activity": "2026-12-16"
     },
     {
       "section": "out",
