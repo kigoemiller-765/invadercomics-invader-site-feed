@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "campaign": {
     "state": "none",
     "title": "THE DIGGER: EYES OF THE DEVIL",
@@ -24,6 +24,7 @@
     "COMING: THIS LAND IS OLD AND DARK #3 :: JAN 20",
     "COMING: EVOCATION #1 :: FOC JAN 4 :: IN SHOPS FEB 24",
     "COMING: THE DIGGER: EYES OF THE DEVIL TP :: FOC FEB 1 :: IN SHOPS MAR 31",
+    "COMING: FATHER FIGURE #1 :: FOC FEB 8 :: IN SHOPS MAR 31",
     "PROTECT. YOUR. SHELVES."
   ],
   "terminal": [
@@ -60,10 +61,58 @@
     {
       "t": "THE DIGGER: EYES OF THE DEVIL TP",
       "d": "mar 31",
-      "u": "https://www.lunardistribution.com/home/search?term=digger"
+      "u": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil"
+    },
+    {
+      "t": "FATHER FIGURE #1",
+      "d": "mar 31",
+      "u": "https://www.lunardistribution.com/home/search?term=father%20figure"
     }
   ],
   "grid": [
+    {
+      "title": "FATHER FIGURE #1 (OF 4)",
+      "creators": [
+        {
+          "n": "tom breyfogle"
+        },
+        {
+          "n": "juan romera"
+        },
+        {
+          "n": "daniel hillyard (cover)"
+        },
+        {
+          "n": "michael nelsen (variants)"
+        }
+      ],
+      "color": "magenta",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1057.jpg",
+      "link": "https://www.lunardistribution.com/home/search?term=father%20figure",
+      "source": "cover :: lunar 0127MP1057",
+      "activity": "2026-12-18",
+      "date": "FOC Feb 8 · in shops Mar 31 · $7.99"
+    },
+    {
+      "title": "THE DIGGER: EYES OF THE DEVIL TP",
+      "creators": [
+        {
+          "n": "t.s. luther"
+        },
+        {
+          "n": "sam gudilin"
+        },
+        {
+          "n": "michael nelsen (cover)"
+        }
+      ],
+      "date": "FOC Feb 1 · in shops Mar 31 · $22.99",
+      "color": "magenta",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
+      "link": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil",
+      "source": "cover :: lunar 0127MP1053",
+      "activity": "2026-12-18"
+    },
     {
       "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
       "creators": [
@@ -79,24 +128,6 @@
       "link": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel",
       "source": "cover :: lunar 1026MP1020",
       "activity": "2026-12-16"
-    },
-    {
-      "title": "THE DIGGER: EYES OF THE DEVIL TP",
-      "creators": [
-        {
-          "n": "t.s. luther"
-        },
-        {
-          "n": "sam gudilin"
-        }
-      ],
-      "date": "FOC Feb 1 · in shops Mar 31",
-      "color": "magenta",
-      "cover": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
-      "contain": true,
-      "link": "https://www.lunardistribution.com/home/search?term=digger",
-      "source": "cover :: kickstarter art (lunar code pending)",
-      "activity": "2026-12-15"
     },
     {
       "title": "FIELD GUIDE TO LEGENDARY CREATURES OF THE UNITED STATES #1 (OF 4): THE NORTHEAST",
@@ -194,7 +225,7 @@
       "date": "out now · released Oct 28"
     },
     {
-      "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1 (OF 4)",
+      "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
       "creators": [
         {
           "n": "shawn lewis"
@@ -209,6 +240,47 @@
       "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
       "source": "cover :: lunar 1026MP1017",
       "activity": "2026-10-26"
+    },
+    {
+      "title": "THE WITCHMASTER OF NORWAY TP",
+      "creators": [
+        {
+          "n": "keith foster",
+          "u": "https://www.keithrfoster.com/"
+        },
+        {
+          "n": "marco fontanili",
+          "u": "https://www.instagram.com/marcofontanili.art/"
+        }
+      ],
+      "date": "out now · released Oct 14",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0826MP1134.jpg",
+      "link": "https://www.invadercomics.com/store/p/witchmasterofnorway",
+      "source": "cover :: lunar 0826MP1134",
+      "activity": "2026-10-14"
+    },
+    {
+      "title": "DEVIL'S CLASS #1",
+      "creators": [
+        {
+          "n": "eli powell",
+          "u": "https://www.instagram.com/instaless_eli/"
+        }
+      ],
+      "date": "out now · released Sep 30 · $9.99",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0726MP1066.jpg",
+      "link": "https://www.invadercomics.com/store/p/devils-class-cvr-a",
+      "source": "cover :: lunar 0726MP1066",
+      "activity": "2026-09-30"
+    },
+    {
+      "placeholder": true,
+      "title": "COMING SOON",
+      "date": "solicitation pending",
+      "color": "muted",
+      "source": "auto-fills from the lunar feed"
     }
   ],
   "carousel": [
@@ -251,6 +323,35 @@
   "releases": [
     {
       "section": "incoming",
+      "title": "FATHER FIGURE #1 (OF 4)",
+      "genres": [
+        "weird"
+      ],
+      "creators": [
+        {
+          "n": "tom breyfogle"
+        },
+        {
+          "n": "juan romera"
+        },
+        {
+          "n": "daniel hillyard (cover)"
+        },
+        {
+          "n": "michael nelsen (variants)"
+        }
+      ],
+      "date": "FOC Feb 8 · in shops Mar 31 · $7.99 · 48pg double-size (1 of 4)",
+      "color": "magenta",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1057.jpg",
+      "link": "https://www.lunardistribution.com/home/search?term=father%20figure",
+      "cta": "FOC FEB 8 - ORDER VIA LUNAR ↗",
+      "source": "cover :: lunar 0127MP1057",
+      "desc": "Raising a kid is hard. Planning a heist is harder. A millennial dad and the kleptomaniac son he just learned he has cross the Midwest robbing morally bankrupt millionaires to save their struggling Ohio hometown. A new four-issue series from Tom Breyfogle and Juan Romera, opening with a 48-page double-size issue.",
+      "activity": "2026-12-18"
+    },
+    {
+      "section": "incoming",
       "title": "THE DIGGER: EYES OF THE DEVIL TP",
       "genres": [
         "weird"
@@ -261,17 +362,19 @@
         },
         {
           "n": "sam gudilin"
+        },
+        {
+          "n": "michael nelsen (cover)"
         }
       ],
-      "date": "FOC Feb 1 · in shops Mar 31",
+      "date": "FOC Feb 1 · in shops Mar 31 · $22.99 · 128pg TP (collects #1-4)",
       "color": "magenta",
-      "cover": "https://i.kickstarter.com/assets/054/896/979/045dcd3bc02e947d58f73210459f9bee_original.jpg?anim=false&fit=cover&gravity=auto&height=873&origin=ugc&q=92&v=1787773999&width=1552&sig=MRh%2Fz2A%2BXihu3Me%2BJW1HK8HjG%2FWCiMJg1kAQU3eueTY%3D",
-      "contain": true,
-      "link": "https://www.lunardistribution.com/home/search?term=digger",
-      "cta": "FOC Feb 1 — ORDER VIA LUNAR ↗",
-      "source": "cover :: kickstarter art (lunar code pending)",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
+      "link": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil",
+      "cta": "FOC FEB 1 - ORDER VIA LUNAR ↗",
+      "source": "cover :: lunar 0127MP1053",
       "desc": "T.S. Luther and Sam Gudilin's sold-out pulp horror miniseries, an evil Indiana Jones adventure, collected into a single trade paperback. Funded on Kickstarter in December 2026; comic shops order through Lunar by February 1.",
-      "activity": "2026-12-15"
+      "activity": "2026-12-18"
     },
     {
       "section": "incoming",
