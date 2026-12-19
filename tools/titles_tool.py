@@ -12,7 +12,9 @@
       Prints a record skeleton from Lunar data for a new title, to paste into titles.json and complete
       (title in house style, credits, lead, pitch, themes, genres, sheet spec).
   python3 tools/titles_tool.py feed <feed.json> [titles.json]
-      Every feed.json releases[] book (by the Lunar code in "source") must have a titles.json record. Prints GAPS.
+      Every feed.json releases[] book (by the Lunar code in "source") must have a titles.json record (GAP), and its
+      FOC / in-shops day in feed.json must match titles.json (MISMATCH). Exit code 0 only when both are clean: the daily
+      task's cheap first check.
 
 Lunar pull rows: the arrays lunar_sync.py documents ([code, title, retail, due, foc, instore, pages, upc, isbn, creators,
 newprint], dates M/D/YYYY) or dicts with those keys. After any --write: commit titles.json; the site updates within
@@ -107,14 +109,26 @@ def template(code, sid, pull):
     print(json.dumps(rec, indent=1, ensure_ascii=False))
     print('# Lunar says:', r.get('title', ''), '|', r.get('creators', ''))
 
+MON = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
+def md(s, word):
+    m = re.search(word + r'\s+([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})', s or '', re.I)
+    return (MON.index(m.group(1).lower()) + 1, int(m.group(2))) if m and m.group(1).lower() in MON else None
+
 def feed(f, d):
-    have = codes(d); gaps = []
+    """GAP: a feed release with no titles.json record. MISMATCH: feed and titles.json disagree on FOC or in-shops day."""
+    have = codes(d); gaps = []; mism = []
     for it in f.get('releases', []):
         m = re.search(r'([0-9]{4}MP[0-9]{3,4})', it.get('source', ''))
-        if not m or m.group(1) not in have: gaps.append((it.get('title'), m.group(1) if m else 'no code'))
+        if not m or m.group(1) not in have: gaps.append((it.get('title'), m.group(1) if m else 'no code')); continue
+        t, p = have[m.group(1)]; tgt = p if p is not None else t
+        for word, k in (('in shops', 'instore'), ('released', 'instore'), ('FOC', 'foc')):
+            fv = md(it.get('date', ''), word); tv = tgt.get(k)
+            if fv and tv and (int(tv[5:7]), int(tv[8:10])) != fv:
+                mism.append((it.get('title'), k, tv, '%s %d' % (MON[fv[0] - 1], fv[1])))
     for g in gaps: print('GAP', g[0], g[1])
-    if not gaps: print('every feed release has a titles.json record')
-    return gaps
+    for x in mism: print('MISMATCH', x[0], x[1], 'titles.json', x[2], 'feed.json', x[3])
+    if not gaps and not mism: print('feed.json and titles.json agree')
+    return gaps, mism
 
 if __name__ == '__main__':
     a = sys.argv[1:]
@@ -132,5 +146,6 @@ if __name__ == '__main__':
             if e: sys.exit('not written, validation failed:\n' + '\n'.join(e))
             save(tp, d); print('written', tp)
     elif cmd == 'template': template(a[1], a[2], load(a[3]))
-    elif cmd == 'feed': feed(load(a[1]), load(a[2] if len(a) > 2 else 'titles.json'))
+    elif cmd == 'feed':
+        g, m = feed(load(a[1]), load(a[2] if len(a) > 2 else 'titles.json')); sys.exit(1 if g or m else 0)
     else: sys.exit(__doc__)
