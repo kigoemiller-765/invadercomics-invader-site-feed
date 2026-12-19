@@ -942,7 +942,7 @@
     "weird"
    ],
    "retail": "6.99",
-   "store_price": "9.99",
+   "store_price": null,
    "pages": 100,
    "isbn": "9798892697071",
    "upc": "",
@@ -961,7 +961,7 @@
     "universal",
     "ipg"
    ],
-   "note": "$9.99 at IPG",
+   "note": "",
    "sheet": null,
    "order": 110
   },
