@@ -384,7 +384,7 @@
     "weird"
    ],
    "retail": "19.99",
-   "store_price": "30.00",
+   "store_price": null,
    "pages": 248,
    "isbn": "9798896607151",
    "upc": "",
@@ -596,7 +596,7 @@
     "sci-fi"
    ],
    "retail": "22.99",
-   "store_price": "19.99",
+   "store_price": null,
    "pages": 124,
    "isbn": "9798896607052",
    "upc": "",
