@@ -71,6 +71,46 @@
   ],
   "grid": [
     {
+      "title": "INVADER COMICS PRESENTS EVOCATION #1",
+      "creators": [
+        {
+          "n": "sam moore"
+        },
+        {
+          "n": "j r harris"
+        },
+        {
+          "n": "michael nelsen (1:5 variant)"
+        }
+      ],
+      "date": "FOC Jan 4 · in shops Feb 24 · $5.99",
+      "color": "magenta",
+      "cover": "https://media.lunardistribution.com/images/covers/large/1226MP0956.jpg",
+      "link": "https://www.invadercomics.com/store/p/evocation-1",
+      "source": "cover :: lunar 1226MP0956",
+      "activity": "2026-11-21"
+    },
+    {
+      "title": "THE DIGGER: EYES OF THE DEVIL TP",
+      "creators": [
+        {
+          "n": "t.s. luther"
+        },
+        {
+          "n": "sam gudilin"
+        },
+        {
+          "n": "michael nelsen (cover)"
+        }
+      ],
+      "date": "FOC Feb 1 · in shops Mar 31 · $22.99",
+      "color": "magenta",
+      "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
+      "link": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil",
+      "source": "cover :: lunar 0127MP1053",
+      "activity": "2026-12-18"
+    },
+    {
       "title": "FATHER FIGURE #1 (OF 4)",
       "creators": [
         {
@@ -94,24 +134,40 @@
       "date": "FOC Feb 8 · in shops Mar 31 · $7.99"
     },
     {
-      "title": "THE DIGGER: EYES OF THE DEVIL TP",
+      "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
       "creators": [
         {
-          "n": "t.s. luther"
+          "n": "shawn lewis"
         },
         {
-          "n": "sam gudilin"
-        },
-        {
-          "n": "michael nelsen (cover)"
+          "n": "ben perkins"
         }
       ],
-      "date": "FOC Feb 1 · in shops Mar 31 · $22.99",
-      "color": "magenta",
-      "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
-      "link": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil",
-      "source": "cover :: lunar 0127MP1053",
-      "activity": "2026-12-18"
+      "date": "in shops Dec 23 · $5.99",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
+      "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
+      "source": "cover :: lunar 1026MP1017",
+      "activity": "2026-10-26"
+    },
+    {
+      "title": "THIS LAND IS OLD AND DARK #3",
+      "creators": [
+        {
+          "n": "ryan crowe",
+          "u": "https://www.instagram.com/doctorcrowe/"
+        },
+        {
+          "n": "abel garcia",
+          "u": "https://abelgrc78.artstation.com/"
+        }
+      ],
+      "date": "in shops Jan 20 · $5.99",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1036.jpg",
+      "link": "https://www.invadercomics.com/store/p/this-land-is-old-and-dark-3",
+      "source": "cover :: lunar 1026MP1036",
+      "activity": "2026-11-02"
     },
     {
       "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
@@ -167,45 +223,6 @@
       "date": "out now · released Nov 25 · $6.99"
     },
     {
-      "title": "INVADER COMICS PRESENTS EVOCATION #1",
-      "creators": [
-        {
-          "n": "sam moore"
-        },
-        {
-          "n": "j r harris"
-        },
-        {
-          "n": "michael nelsen (1:5 variant)"
-        }
-      ],
-      "date": "FOC Jan 4 · in shops Feb 24 · $5.99",
-      "color": "magenta",
-      "cover": "https://media.lunardistribution.com/images/covers/large/1226MP0956.jpg",
-      "link": "https://www.invadercomics.com/store/p/evocation-1",
-      "source": "cover :: lunar 1226MP0956",
-      "activity": "2026-11-21"
-    },
-    {
-      "title": "THIS LAND IS OLD AND DARK #3",
-      "creators": [
-        {
-          "n": "ryan crowe",
-          "u": "https://www.instagram.com/doctorcrowe/"
-        },
-        {
-          "n": "abel garcia",
-          "u": "https://abelgrc78.artstation.com/"
-        }
-      ],
-      "date": "in shops Jan 20 · $5.99",
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1036.jpg",
-      "link": "https://www.invadercomics.com/store/p/this-land-is-old-and-dark-3",
-      "source": "cover :: lunar 1026MP1036",
-      "activity": "2026-11-02"
-    },
-    {
       "title": "THIS LAND IS OLD AND DARK #2",
       "creators": [
         {
@@ -223,23 +240,6 @@
       "source": "cover :: lunar 0826MP1119",
       "activity": "2026-10-28",
       "date": "out now · released Oct 28"
-    },
-    {
-      "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
-      "creators": [
-        {
-          "n": "shawn lewis"
-        },
-        {
-          "n": "ben perkins"
-        }
-      ],
-      "date": "in shops Dec 23 · $5.99",
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
-      "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
-      "source": "cover :: lunar 1026MP1017",
-      "activity": "2026-10-26"
     },
     {
       "title": "THE WITCHMASTER OF NORWAY TP",
