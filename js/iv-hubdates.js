@@ -52,6 +52,7 @@
       for (var i = 0; i < leaves.length; i++) {
         var el = leaves[i]; if (el.children.length) continue;
         var txt = (el.textContent || '').trim();
+        if (/[\u00b7$]/.test(txt)) continue; /* feed-built lines (price, pages) are kept current by the feed */
         if (!DATED.test(txt.replace(/^(illustrated novel|graphic novel|trade paperback|single issue|one-shot|hardcover|illustrated book) :: /i, ''))) continue;
         var nl = line(r, t);
         var pre = txt.match(/^((illustrated novel|graphic novel|trade paperback|single issue|one-shot|hardcover|illustrated book) :: )/i);
@@ -68,6 +69,11 @@
       }
     }
     for (var c = 0; c < cards.length; c++) fix(cards[c]);
+    /* hub pages: number ranges written with an en dash ("#1\u20134") read "#1 to 4" (house rule: no en or em dashes) */
+    if (/^\/(horror|weird|sci-fi|illustrated-novels|where-to-buy|retailers|faq)\/?$/.test(location.pathname)) {
+      var mw = document.querySelector('main'), tw = mw && document.createTreeWalker(mw, NodeFilter.SHOW_TEXT), tn;
+      while (tw && (tn = tw.nextNode())) if (/\d\s*\u2013\s*\d/.test(tn.nodeValue)) tn.nodeValue = tn.nodeValue.replace(/(\d)\s*\u2013\s*(\d)/g, '$1 to $2');
+    }
     /* cards without data-match (illustrated novels page): a dated line near a store link */
     var spans = document.querySelectorAll('main span, main div');
     for (var k = 0; k < spans.length; k++) {
