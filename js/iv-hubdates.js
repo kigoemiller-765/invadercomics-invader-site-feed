@@ -56,6 +56,8 @@
         var nl = line(r, t);
         var pre = txt.match(/^((illustrated novel|graphic novel|trade paperback|single issue|one-shot|hardcover|illustrated book) :: )/i);
         if (pre) nl = pre[1] + nl;
+        var iss = txt.match(/^(#\d+) (?!and )/);
+        if (iss && !(r.parts && r.parts.length)) nl = iss[1] + ' ' + nl;
         if (el.getAttribute('data-iv-was') === null) el.setAttribute('data-iv-was', txt);
         el.textContent = nl;
       }
