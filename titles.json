@@ -1416,5 +1416,26 @@
    "sheet": null,
    "order": 123
   }
- ]
+ ],
+ "other_codes": {
+  "0226MP0913": "thedigger3",
+  "0226MP0914": "thedigger3",
+  "0226MP0915": "donotdisturb3",
+  "0226MP0916": "donotdisturb3",
+  "0426MP0895": "donotdisturb3-6yw9e",
+  "0426MP0896": "donotdisturb3-6yw9e",
+  "0526MP0994": "thedigger3-zpyzm",
+  "0526MP0995": "thedigger3-zpyzm",
+  "1025MP0799": "artillery2",
+  "1025MP0800": "artillery2",
+  "1125MP0781": "the-digger-issue-1",
+  "1125MP0782": "the-digger-issue-1",
+  "1225MP0834": "artillery3",
+  "1225MP0835": "artillery3",
+  "1225MP0842": "thedigger2",
+  "1225MP0843": "thedigger2",
+  "1225MP0844": "donotdisturb2",
+  "1225MP0845": "donotdisturb2"
+ },
+ "other_codes_note": "Lunar codes that belong to a store listing but are not their own record (later issues and covers of a series listed by its first issue). Known, so the Lunar check does not report them as new."
 }
