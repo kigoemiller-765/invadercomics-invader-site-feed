@@ -1,0 +1,1420 @@
+{
+ "version": 1,
+ "updated": "2026-12-18",
+ "about": "Invader Comics print titles, one record per store listing. Pages compute FOC / coming / out now from foc and instore (YYYY-MM-DD, US Eastern). Edit with titles_tool.py.",
+ "titles": [
+  {
+   "id": "invader-comics-presents-the-naughty-list",
+   "title": "Invader Comics Presents: The Naughty List #1 (of 4)",
+   "series": "The Naughty List",
+   "format": "Single issue",
+   "credits": "Written by Shawn Lewis. Art and cover by Ben Perkins.",
+   "lead": "Issue #1 of 4, from Invader's Gory Books line. A massacre at the North Pole, and Santa takes the fall.",
+   "pitch": "The festive world begins to bleed out when a horrific massacre comes to the North Pole. Blamed as the sole perpetrator, a grizzled, jaded Santa Claus is locked away in a maximum-security asylum for the mythologically iconic and insane. But when a deadly jailbreak unleashes a pantheon of deranged holiday icons onto a defenseless world, Santa Claus is the only one capable of hunting down a rogue gallery of psychotic holiday legends.",
+   "themes": "Christmas horror, a dark Santa Claus, an asylum for mythological icons, a holiday slasher jailbreak. For readers of Krampus, Violent Night and holiday horror comics.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "5.99",
+   "store_price": null,
+   "pages": 32,
+   "isbn": "",
+   "upc": "78503495781900111",
+   "lunar": [
+    "1026MP1017"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-11-02",
+   "instore": "2026-12-23",
+   "store": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
+   "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 1,
+    "spec": "Single issue, 32 pages, $5.99. Gory Books line. Four-issue series."
+   },
+   "order": 1
+  },
+  {
+   "id": "mijwr8xpfjhu1q964jp1xqpesvq09c",
+   "title": "This Land Is Old and Dark #1 to #3 (of 3)",
+   "series": "This Land Is Old and Dark",
+   "format": "Single issues",
+   "credits": "Written by Ryan Crowe. Art by Abel Garcia. Colors by Middleton.",
+   "lead": "Colonial horror beyond the walls of Fort Courage, developed with mentorship from Scott Snyder. A complete three-issue series.",
+   "pitch": "Beloved by the people. Feared by the council. Hunted by something primeval. Jacques Du Lac is the most adored man in Fort Courage, and that makes him the most dangerous. When the corrupt leadership council decides his popularity threatens their grip on the settlement, they cast him beyond the fort's impenetrable walls and into the howling dark, where monsters wear the faces of the dead and the wilderness itself remembers every footprint. In #3, the finale, the walls that kept The Vast out finally give.",
+   "themes": "colonial folk horror, an isolated frontier settlement run by a corrupt council, monsters that wear the faces of the dead. For readers of The Witch, The Terror and supernatural frontier comics. A complete three-issue series.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "5.99",
+   "store_price": null,
+   "pages": 24,
+   "isbn": "",
+   "upc": "78503495778900111",
+   "lunar": [
+    "0626MP0995",
+    "0626MP0996",
+    "0626MP0997",
+    "0826MP1119",
+    "0826MP1120",
+    "0826MP1121",
+    "1026MP1036",
+    "1026MP1037",
+    "1026MP1038"
+   ],
+   "covers": [],
+   "parts": [
+    {
+     "label": "#1",
+     "code": "0626MP0995",
+     "id": "mijwr8xpfjhu1q964jp1xqpesvq09c",
+     "foc": "2026-06-29",
+     "instore": "2026-08-26"
+    },
+    {
+     "label": "#2",
+     "code": "0826MP1119",
+     "id": "this-land-is-old-and-dark-2",
+     "foc": "2026-08-31",
+     "instore": "2026-10-28"
+    },
+    {
+     "label": "#3",
+     "code": "1026MP1036",
+     "id": "this-land-is-old-and-dark-3",
+     "foc": "2026-11-02",
+     "instore": "2027-01-20"
+    }
+   ],
+   "foc": "2026-11-02",
+   "instore": "2027-01-20",
+   "store": "https://www.invadercomics.com/store/p/mijwr8xpfjhu1q964jp1xqpesvq09c",
+   "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1036.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 2,
+    "spec": "Single issues, 24 pages, $5.99 each, three-issue series. Cover B and Cover C on every issue; the #1 and #3 Cover C are 1:5 retailer incentives."
+   },
+   "order": 2
+  },
+  {
+   "id": "evocation-1",
+   "title": "Invader Comics Presents: Evocation #1",
+   "series": "Evocation",
+   "format": "Single issue",
+   "credits": "Written by Sam Moore. Art and cover by J.R. Harris. Cover B by Michael Nelsen.",
+   "lead": "A standalone dark fantasy one-shot and the first tale of a new universe.",
+   "pitch": "Evocation follows a mysterious figure known only as the story merchant, who wanders the lands telling tales and bestowing magic on those who hear them. Dangerous monsters and cunning spirits lurk around every corner in sagas that speak of hope, loss, and the mystical nature of our world. This is the first standalone tale in a new universe.",
+   "themes": "a wandering storyteller who grants magic through his tales, folklore monsters and cunning spirits, dark fantasy with an anthology feel. For readers of The Sandman, Hellboy's folk tales and Over the Garden Wall. A standalone one-shot.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "5.99",
+   "store_price": null,
+   "pages": 32,
+   "isbn": "",
+   "upc": "78503495782600111",
+   "lunar": [
+    "1226MP0956",
+    "1226MP0957"
+   ],
+   "covers": [
+    {
+     "label": "Cover A by J.R. Harris",
+     "code": "1226MP0956",
+     "price": "5.99"
+    },
+    {
+     "label": "Cover B 1:5 incentive by Michael Nelsen",
+     "code": "1226MP0957",
+     "price": "9.99"
+    }
+   ],
+   "parts": [],
+   "foc": "2027-01-04",
+   "instore": "2027-02-24",
+   "store": "https://www.invadercomics.com/store/p/evocation-1",
+   "cover": "https://media.lunardistribution.com/images/covers/large/1226MP0956.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 3,
+    "spec": "Single issue one-shot, 32 pages, $5.99. Cover A by J.R. Harris; Cover B is a 1:5 retailer incentive by Michael Nelsen."
+   },
+   "order": 3
+  },
+  {
+   "id": "the-digger-eyes-of-the-devil-tp",
+   "title": "The Digger: Eyes of the Devil TP",
+   "series": "The Digger",
+   "format": "Trade paperback",
+   "credits": "Written by T.S. Luther. Art by Sam Gudilin. Cover by Sam Gudilin and Michael Nelsen.",
+   "lead": "Trade paperback collecting The Digger #1 to #4, the sold-out indie hit. Funded on Kickstarter in December 2026.",
+   "pitch": "In 1930s Veracruz, Mexico, along the Gulf Coast, locals make money guiding tourists and treasure hunters. One name is spoken only in whispers, the one man the guides stay away from: The Digger. The Kid has not heard the rumors, and does not know the man with the eyes of the devil always comes back alone. He only knows he needs money for his sick grandmother, that the man has money, and that he knows where the Olmec ruins are. What begins as guide and treasure hunter turns into cat and mouse. Collects The Digger #1 to #4.",
+   "themes": "pulp adventure, treasure hunting, 1930s Mexico, hidden Olmec ruins, a villain as the lead. For readers who want Indiana Jones told from the bad guy's side, and adventure comics with a horror edge. Collects the complete four-issue series.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "22.99",
+   "store_price": null,
+   "pages": 128,
+   "isbn": "9798896607083",
+   "upc": "",
+   "lunar": [
+    "0127MP1053"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2027-02-01",
+   "instore": "2027-03-31",
+   "store": "https://www.invadercomics.com/store/p/the-digger-eyes-of-the-devil-tp",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 4,
+    "spec": "Trade paperback, 128 pages, $22.99. Collects The Digger #1 to #4. The single issues sold out at the distributor level in first printing."
+   },
+   "order": 4
+  },
+  {
+   "id": "father-figure-1",
+   "title": "Father Figure #1 (of 4)",
+   "series": "Father Figure",
+   "format": "Single issue",
+   "credits": "Written by Tom Breyfogle. Art by Juan Romera. Cover A by Daniel Hillyard; Covers B and C by Michael Nelsen.",
+   "lead": "Issue #1 of 4 of a new series: a double-size, 48-page first issue.",
+   "pitch": "Raising a kid is hard. Planning a heist is harder. A millennial father and the kleptomaniac son he just found out he has travel the Midwest in secret, pulling elaborate and sometimes disturbing robberies on every morally bankrupt millionaire in their path, all to help their crumbling hometown in Ohio. But their double lives on the road are catching up with them.",
+   "themes": "a heist road trip across the Midwest, a father and the son he just learned he had, robbing corrupt millionaires to save an Ohio hometown, crime comedy with a dark streak. For readers of heist stories and road-trip comics.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "7.99",
+   "store_price": null,
+   "pages": 48,
+   "isbn": "",
+   "upc": "78503495783300111",
+   "lunar": [
+    "0127MP1057",
+    "0127MP1058",
+    "0127MP1059"
+   ],
+   "covers": [
+    {
+     "label": "Cover A by Daniel Hillyard",
+     "code": "0127MP1057",
+     "price": "7.99"
+    },
+    {
+     "label": "Cover B by Michael Nelsen",
+     "code": "0127MP1058",
+     "price": "7.99"
+    },
+    {
+     "label": "Cover C 1:5 incentive by Michael Nelsen",
+     "code": "0127MP1059",
+     "price": "9.99"
+    }
+   ],
+   "parts": [],
+   "foc": "2027-02-08",
+   "instore": "2027-03-31",
+   "store": "https://www.invadercomics.com/store/p/father-figure-1",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1057.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 5,
+    "spec": "Single issue, 48 pages, double-size, $7.99. Cover A by Daniel Hillyard, Cover B by Michael Nelsen, Cover C 1:5 retailer incentive by Michael Nelsen. Four-issue series."
+   },
+   "order": 5
+  },
+  {
+   "id": "nosferatu-graphic-novel",
+   "title": "Nosferatu: Behind the Horror and Death (Trade Paperback)",
+   "series": "Nosferatu",
+   "format": "Illustrated book",
+   "credits": "Created, written and illustrated by Marco Fontanili.",
+   "lead": "An illustrated history of the classic German Expressionist film Nosferatu: its birth, near destruction, and resurrection.",
+   "pitch": "Italian artist Marco Fontanili's illustrative exploration of the history, life, death, and legacy of one of the most important horror films of all time. 176 pages of evolving art telling the tragic story behind the film: from its birth, its assassination and near extermination, to its eventual resurrection.",
+   "themes": "silent film history, the 1922 Nosferatu, German Expressionism, the lawsuit that nearly erased the film, vampire cinema. An illustrated art book for readers of film history and horror.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "22.99",
+   "store_price": null,
+   "pages": 176,
+   "isbn": "9798902145257",
+   "upc": "",
+   "lunar": [
+    "1026MP1020"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-10-26",
+   "instore": "2026-12-16",
+   "store": "https://www.invadercomics.com/store/p/nosferatu-graphic-novel",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/7c4cbfe8-38aa-4ccb-8cf0-9bee52bec16e/Nosferatu+-+new+cover.png",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 6,
+    "spec": "Illustrated book, trade paperback, 176 pages, sideways format. $22.99 retail."
+   },
+   "order": 6
+  },
+  {
+   "id": "invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast",
+   "title": "Field Guide to Legendary Creatures of the United States #1: The Northeast",
+   "series": "Field Guide to Legendary Creatures",
+   "format": "Single issue",
+   "credits": "Written by Michael Perkins. Art by Asher Benson, Pete Collins and artists from across the Northeast. Cover by Michael Nelsen.",
+   "lead": "Issue #1 of 4. One creature from each state, each drawn by a comic artist from that state.",
+   "pitch": "This guide compiles eyewitness reports, articles, and artist renderings of creatures, legends, oddities, and mysteries from around the United States, offered in the hope that if you encounter any of these creatures, you will be armed with the information you need to survive. Be warned, be prepared, and most importantly, be curious. The first of a four-volume set.",
+   "themes": "American folklore, cryptids and legendary creatures by state, a field guide format, one artist per state. For readers of cryptid guides and regional monster lore. Volume 1 covers the Northeast.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "3.99",
+   "store_price": null,
+   "pages": 28,
+   "isbn": "",
+   "upc": "78503495780200111",
+   "lunar": [
+    "0926MP0978"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-09-28",
+   "instore": "2026-12-09",
+   "store": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0978.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 7,
+    "spec": "Single issue, 28 pages, $3.99. One creature per state, one artist per state. Volume 1 of 4: the Northeast."
+   },
+   "order": 7
+  },
+  {
+   "id": "first-wave-vol-2",
+   "title": "First Wave Vol. 2: The Invader Anthology",
+   "series": "First Wave",
+   "format": "Anthology",
+   "credits": "Various creators. Cover by Michael Nelsen.",
+   "lead": "Invader's quarterly anthology, Volume 2: first issues, teasers, covers and exclusive shorts. 100 pages, black and white, manga-sized.",
+   "pitch": "First Wave is Invader's quarterly anthology offering a first look at our best books: 100 pages of black-and-white first issues, teasers, covers, and exclusive shorts in a smaller, manga-inspired format. For lovers of sci-fi, horror, adventure, young adult, mystery and thriller.",
+   "themes": "an anthology sampler: first issues, teasers and covers from several Invader series in one 100-page book. For readers who want to try a few series before buying the full runs.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "6.99",
+   "store_price": null,
+   "pages": 100,
+   "isbn": "9798896607113",
+   "upc": "",
+   "lunar": [
+    "0926MP0979"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-10-05",
+   "instore": "2026-11-25",
+   "store": "https://www.invadercomics.com/store/p/first-wave-vol-2",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0979.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 8,
+    "spec": "Anthology trade paperback, 100 pages, black and white, manga-sized. $6.99."
+   },
+   "order": 8
+  },
+  {
+   "id": "witchmasterofnorway",
+   "title": "The Witchmaster of Norway: An Illustrated Novel (Trade Paperback)",
+   "series": "The Witchmaster of Norway",
+   "format": "Illustrated novel",
+   "credits": "Written by Keith Foster. Illustrations and cover by Marco Fontanili.",
+   "lead": "A full-length illustrated novel of Scandinavian cosmic horror, Keith Foster's novel debut, with 16 interior illustrations.",
+   "pitch": "In the frozen shadows of Vardø, Norway, where the sun vanishes for a month and legends never sleep, journalist Mitchell Thomsen returns home to confront a haunting from his past. As he digs into the writings of a Sámi man named Arvid Poulsen, the centuries-old Vardø witch trials resurface, and reality begins to slip. An illustrated novel (Invader calls them hybrid novels) is a full prose novel with original art throughout, so it reads like a novel and looks like a comic.",
+   "themes": "Scandinavian folklore, the Vardø witch trials, cosmic horror, a town in polar night. A full-length illustrated novel for readers of Lovecraft, The Ritual, and the illustrated editions from Beehive Books and Suntup. Sometimes searched as The Witch Master of Norway.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "19.99",
+   "store_price": "30.00",
+   "pages": 248,
+   "isbn": "9798896607151",
+   "upc": "",
+   "lunar": [
+    "0826MP1134"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-08-31",
+   "instore": "2026-10-14",
+   "store": "https://www.invadercomics.com/store/p/witchmasterofnorway",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/e68a73b2-d7ec-4a92-b43f-642b40b26a20/Witchmaster+Cover+spread.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 9,
+    "spec": "Illustrated novel, trade paperback, 248 pages, 16 interior illustrations. $19.99 retail in shops (Lunar / IPG)."
+   },
+   "order": 9
+  },
+  {
+   "id": "devils-class-cvr-a",
+   "title": "Devil's Class",
+   "series": "Devil's Class",
+   "format": "Single issue",
+   "credits": "Written, drawn and lettered by Eli Powell. Cover B by Mike Nelsen.",
+   "lead": "An 80-page horror mystery one-shot in hand-drawn black and white.",
+   "pitch": "Mr. Smith begins a new assignment, teaching at a strange private school. But what happens after class is much worse than detention. From Eli Powell, who previously brought us Ravage and Still, comes his newest horror mystery: a chilling, haunting combination of Children of the Corn and Shutter Island.",
+   "themes": "a strange private school, a new teacher who learns too late, slow-building dread in hand-drawn black and white. For readers of Children of the Corn and Shutter Island, and anyone looking for a standalone horror comic set at a boarding school.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "9.99",
+   "store_price": null,
+   "pages": 80,
+   "isbn": "",
+   "upc": "78503495779600111",
+   "lunar": [
+    "0726MP1066",
+    "0726MP1067"
+   ],
+   "covers": [
+    {
+     "label": "Cover A by Eli Powell",
+     "code": "0726MP1066",
+     "price": "9.99"
+    },
+    {
+     "label": "Cover B by Mike Nelsen",
+     "code": "0726MP1067",
+     "price": "9.99"
+    }
+   ],
+   "parts": [],
+   "foc": "2026-07-27",
+   "instore": "2026-10-07",
+   "store": "https://www.invadercomics.com/store/p/devils-class-cvr-a",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0726MP1066.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 10,
+    "spec": "Single issue one-shot, 80 pages, $9.99. Cover A and Cover B. Hand-drawn black and white."
+   },
+   "order": 10
+  },
+  {
+   "id": "the-digger-issue-1",
+   "title": "The Digger #1 to #4 (of 4), Second Printings",
+   "series": "The Digger",
+   "format": "Single issues",
+   "credits": "Written by T.S. Luther. Art by Sam Gudilin. Second printing covers by Sam Gudilin and Michael Nelsen.",
+   "lead": "Invader's best-selling series: an evil Indiana Jones adventure in 1930s Mexico. The first printings sold out at the distributor level.",
+   "pitch": "In 1930s Veracruz, Mexico, along the Gulf Coast, locals make money guiding tourists and treasure hunters. One name is spoken only in whispers, the one man the guides stay away from: The Digger. The Kid has not heard the rumors, and does not know the man with the eyes of the devil always comes back alone. He only knows he needs money for his sick grandmother, that the man has money, and that he knows where the Olmec ruins are. What begins as guide and treasure hunter turns into cat and mouse.",
+   "themes": "pulp adventure, treasure hunting, 1930s Mexico, hidden Olmec ruins, a villain as the lead. For readers who want Indiana Jones told from the bad guy's side, and adventure comics with a horror edge. A complete four-issue series.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "6.99",
+   "store_price": null,
+   "pages": 32,
+   "isbn": "",
+   "upc": "73238825954000112",
+   "lunar": [
+    "0626MP8002",
+    "0626MP8003",
+    "0626MP8004",
+    "0626MP8005"
+   ],
+   "covers": [],
+   "parts": [
+    {
+     "label": "#1",
+     "code": "0626MP8002",
+     "id": "the-digger-issue-1",
+     "foc": "2026-06-29",
+     "instore": "2026-08-26"
+    },
+    {
+     "label": "#2",
+     "code": "0626MP8003",
+     "id": "thedigger2",
+     "foc": "2026-06-29",
+     "instore": "2026-08-26"
+    },
+    {
+     "label": "#3",
+     "code": "0626MP8004",
+     "id": "thedigger3",
+     "foc": "2026-06-29",
+     "instore": "2026-08-26"
+    },
+    {
+     "label": "#4",
+     "code": "0626MP8005",
+     "id": "thedigger3-zpyzm",
+     "foc": "2026-06-29",
+     "instore": "2026-08-26"
+    }
+   ],
+   "foc": "2026-06-29",
+   "instore": "2026-08-26",
+   "store": "https://www.invadercomics.com/store/p/the-digger-issue-1",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0626MP8002.jpg",
+   "direct": "second printings in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "Collected in The Digger: Eyes of the Devil TP (Lunar 0127MP1053).",
+   "sheet": {
+    "order": 11,
+    "status": "SECOND PRINTINGS OUT NOW :: #1 to #4",
+    "spec": "Single issues, $6.99, four-issue series, new covers on the second printings. The first printings sold out at the distributor level."
+   },
+   "order": 11
+  },
+  {
+   "id": "devilintheherd",
+   "title": "The Devil in the Herd",
+   "series": "The Devil in the Herd",
+   "format": "Single issue",
+   "credits": "Written, drawn and lettered by Katelyn Windels.",
+   "lead": "A supernatural horror western one-shot, funded on Kickstarter. Invader's best-selling single book of 2026.",
+   "pitch": "In the unforgiving deserts of the American Southwest, a faceless man with burning red eyes trails a cattle drive: silent, patient, and unseen by all but one. Jedidiah is no stranger to hardship, but he knows something is wrong long before the others do. The thing stalking them is not here for the herd. It is here for a soul.",
+   "themes": "a supernatural western, a cattle drive stalked by something that is not a man, sin and survival in the desert. For readers of The Sixth Gun, Pretty Deadly and Blood Meridian. A complete story in one issue.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "7.99",
+   "store_price": null,
+   "pages": 48,
+   "isbn": "",
+   "upc": "78503495777200111",
+   "lunar": [
+    "0326MP0870",
+    "0326MP0871"
+   ],
+   "covers": [
+    {
+     "label": "Cover A by Katelyn Windels",
+     "code": "0326MP0870",
+     "price": "7.99"
+    },
+    {
+     "label": "Cover B by Katelyn Windels",
+     "code": "0326MP0871",
+     "price": "7.99"
+    }
+   ],
+   "parts": [],
+   "foc": "2026-04-06",
+   "instore": "2026-06-03",
+   "store": "https://www.invadercomics.com/store/p/devilintheherd",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0326MP0870.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": {
+    "order": 12,
+    "spec": "One-shot graphic novel, 48 pages, $7.99. Cover A and Cover B."
+   },
+   "order": 12
+  },
+  {
+   "id": "bbovfjqts1zihk64v3n7r6s1imhtke",
+   "title": "Artillery: The Collected Trade Paperback",
+   "series": "Artillery",
+   "format": "Trade paperback",
+   "credits": "Written, drawn and lettered by Jimmie Robinson.",
+   "lead": "The complete three-issue series in one volume: A.I. stole your art, and three artists are going to steal it back.",
+   "pitch": "",
+   "themes": "an AI that steals human art, a heist crew of artists, creativity as a superpower. For readers who want a sci-fi story about what generative AI does to artists. Collects Artillery #1 to #3.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "22.99",
+   "store_price": "19.99",
+   "pages": 124,
+   "isbn": "9798896607052",
+   "upc": "",
+   "lunar": [
+    "0626MP0928"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-07-06",
+   "instore": "2026-09-02",
+   "store": "https://www.invadercomics.com/store/p/bbovfjqts1zihk64v3n7r6s1imhtke",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0626MP0928.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 100
+  },
+  {
+   "id": "neurocrontb",
+   "title": "Neurocron Vol. 1: Trade Paperback",
+   "series": "Neurocron",
+   "format": "Trade paperback",
+   "credits": "Written by Daniel Powell and Erin Foley-Chan. Art by Dennis Calero. Cover by Michael Nelsen.",
+   "lead": "Cyberpunk crime: a murder in the Techslum and a biotech conspiracy. Collects Neurocron #1 to #4.",
+   "pitch": "",
+   "themes": "cyberpunk crime, a murder investigation in a tech slum, illegal biotech, corporate conspiracy. For readers of Blade Runner, Altered Carbon and Transmetropolitan.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "22.99",
+   "store_price": null,
+   "pages": 120,
+   "isbn": "9798892697132",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/neurocrontb",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/16b87a42-70e2-422f-a5a2-17e5e14c9a19/STL321692.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 101
+  },
+  {
+   "id": "kodoja-volume-1",
+   "title": "Kodoja Vol. 1: Terror Mountain Showdown",
+   "series": "Kodoja",
+   "format": "Trade paperback",
+   "credits": "Written by Keith Foster. Art by Rory Smith. Cover by Elroy Jenkins.",
+   "lead": "Giant monsters meet H.P. Lovecraft. Collects issues #1 to #5.",
+   "pitch": "",
+   "themes": "kaiju, a bioengineered giant weapon that wakes up and goes out of control, H.P. Lovecraft, a global monster war. For readers of Godzilla, Pacific Rim and Ultraman.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "15.00",
+   "store_price": null,
+   "pages": null,
+   "isbn": "",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/kodoja-volume-1",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1645491032534-YPNFUY7T7QO3NNRYD7TE/Kodoja-Volume-1-INV.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "No ISBN: available direct from Invader only",
+   "sheet": null,
+   "order": 102
+  },
+  {
+   "id": "kodojavol3",
+   "title": "Kodoja Vol. 3",
+   "series": "Kodoja",
+   "format": "Trade paperback",
+   "credits": "Written by Keith Foster. Art by Rory Smith. Cover by Elroy Jenkins.",
+   "lead": "The kaiju war escalates.",
+   "pitch": "",
+   "themes": "kaiju, a global monster war, the Cosmic Awakening. For readers of Godzilla, Pacific Rim and Ultraman.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "15.00",
+   "store_price": null,
+   "pages": null,
+   "isbn": "9781636259659",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/kodojavol3",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1645489676082-6UEL2GCM80RDFRGSQ70E/Kodoja-Cover-TPB-Vol-3-INV.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 103
+  },
+  {
+   "id": "greetingfromthemaglevvol1",
+   "title": "Greetings from the Maglev Vol. 1",
+   "series": "Greetings from the Maglev",
+   "format": "Trade paperback",
+   "credits": "Written by Mark Espinosa. Art by Adam Cahoon.",
+   "lead": "Volume 1 of the three-volume post-apocalyptic graphic novel.",
+   "pitch": "",
+   "themes": "post-apocalyptic America, a solar-powered magnetic superhighway, gangs versus corporations, a road-trip dystopia. For readers of Mad Max, Snowpiercer and The Walking Dead.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "14.99",
+   "store_price": null,
+   "pages": 80,
+   "isbn": "9798888963586",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/greetingfromthemaglevvol1",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1689274239175-M2CFGVHXJBIE3OGEWF3U/STL281938.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 104
+  },
+  {
+   "id": "maglev2-post-apocalyptic-comics",
+   "title": "Greetings from the Maglev Vol. 2",
+   "series": "Greetings from the Maglev",
+   "format": "Trade paperback",
+   "credits": "Written by Mark Espinosa. Art by Adam Cahoon.",
+   "lead": "Volume 2 of the three-volume post-apocalyptic graphic novel.",
+   "pitch": "",
+   "themes": "post-apocalyptic America, a solar-powered magnetic superhighway, gangs versus corporations, a road-trip dystopia. For readers of Mad Max, Snowpiercer and The Walking Dead.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "16.99",
+   "store_price": null,
+   "pages": 80,
+   "isbn": "9798892697088",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/maglev2-post-apocalyptic-comics",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/7dbc9728-dccd-4321-b025-45f11ac6c548/unnamed-2.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 105
+  },
+  {
+   "id": "backtofairtayliatp",
+   "title": "Back to Fairtaylia Vol. 1 (Trade Paperback)",
+   "series": "Back to Fairtaylia",
+   "format": "Trade paperback",
+   "credits": "Written by Jorg Alberts and Roland Heep. Art by P.R. Dedelis.",
+   "lead": "The collected dark, funny fairy-tale fantasy.",
+   "pitch": "",
+   "themes": "adults dragged back to the fairy-tale world they found as children, dark comic fantasy. For readers of The Magicians, Fables and Shrek with the gloves off.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "24.99",
+   "store_price": null,
+   "pages": 160,
+   "isbn": "9798892697149",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/backtofairtayliatp",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1713234342057-FW12XO5O8IRZSVEWOGVQ/STL317657.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 106
+  },
+  {
+   "id": "onyx",
+   "title": "Onyx the Fortuitous & the Talisman of Souls: The Gory Book (Official Storybook of the Film, Hardcover)",
+   "series": "Onyx the Fortuitous",
+   "format": "Hardcover storybook",
+   "credits": "Written by Andrew Bowser, the creator of Onyx. Illustrations by Kyle Hilton.",
+   "lead": "The official storybook of the film, retold in classic picture-book style. A Gory Books hardcover. This is the book, not the movie.",
+   "pitch": "",
+   "themes": "the official storybook of the Onyx the Fortuitous film, horror comedy, picture-book style made for adults.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "19.99",
+   "store_price": null,
+   "pages": null,
+   "isbn": "9798896607335",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/onyx",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/5c13cc54-2873-4d26-be10-820494e96df6/Onyx_Cover_Final_C.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 107
+  },
+  {
+   "id": "animals-outbreak-volume-one-zombie-comics",
+   "title": "Animals: Outbreak (Collected Edition)",
+   "series": "Animals",
+   "format": "Trade paperback",
+   "credits": "Written by Keith Foster. Art by Ed Condon, Nico Mierez and Carlo Romero. Cover by Will Perkins.",
+   "lead": "The collected edition of Animals, the indie horror hit that sold out at the distributor level.",
+   "pitch": "",
+   "themes": "eco-horror, a virus that makes animals intelligent and deadly, Olympic National Park. For readers of The Birds, Zoo and zombie comics with a twist.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "15.99",
+   "store_price": null,
+   "pages": 68,
+   "isbn": "9798896607267",
+   "upc": "",
+   "lunar": [
+    "0925MP0813"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2025-09-29",
+   "instore": "2025-12-03",
+   "store": "https://www.invadercomics.com/store/p/animals-outbreak-volume-one-zombie-comics",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0925MP0813.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "Comic shop edition at Lunar: ISBN 9798896607298",
+   "sheet": null,
+   "order": 108
+  },
+  {
+   "id": "deaths-immortal-hunter-collected-shorts",
+   "title": "Death's Immortal Hunter: Collected Shorts",
+   "series": "Death's Immortal Hunter",
+   "format": "Trade paperback",
+   "credits": "Written by Kevin Miller. Art by Dean Kotz, Dave Mims and Camilo Ponce. Cover by Dean Kotz.",
+   "lead": "Part Highlander, part Constantine, part Hellboy. The collected short stories.",
+   "pitch": "",
+   "themes": "an immortal demon hunter, an ultimatum from Death itself, supernatural action in short stories. For readers of Hellboy, Highlander and Constantine.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "9.99",
+   "store_price": null,
+   "pages": 44,
+   "isbn": "9798896607274",
+   "upc": "",
+   "lunar": [
+    "0925MP0826"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2025-09-29",
+   "instore": "2025-12-03",
+   "store": "https://www.invadercomics.com/store/p/deaths-immortal-hunter-collected-shorts",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0925MP0826.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "Comic shop edition at Lunar: ISBN 9798896607281",
+   "sheet": null,
+   "order": 109
+  },
+  {
+   "id": "first-wave-anthology-sampler",
+   "title": "First Wave: The Invader Anthology Sampler",
+   "series": "First Wave",
+   "format": "Anthology",
+   "credits": "Various creators. Cover by Michael Nelsen.",
+   "lead": "Invader's anthology: a first look at our best current and upcoming books. 100 pages, black and white, manga-sized.",
+   "pitch": "",
+   "themes": "an anthology sampler: first issues, teasers and covers from several Invader series in one 100-page book.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "6.99",
+   "store_price": "9.99",
+   "pages": 100,
+   "isbn": "9798892697071",
+   "upc": "",
+   "lunar": [
+    "1225MP0855"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-01-12",
+   "instore": "2026-03-18",
+   "store": "https://www.invadercomics.com/store/p/first-wave-anthology-sampler",
+   "cover": "https://media.lunardistribution.com/images/covers/large/1225MP0855.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "$9.99 at IPG",
+   "sheet": null,
+   "order": 110
+  },
+  {
+   "id": "still-atmospheric-horror",
+   "title": "Still (Graphic Novel)",
+   "series": "Still",
+   "format": "Graphic novel",
+   "credits": "Written and drawn by Eli Powell.",
+   "lead": "Atmospheric horror from Eli Powell, the follow-up to Ravage.",
+   "pitch": "",
+   "themes": "atmospheric horror, a hunter alone in a snowbound forest, guilt that takes the shape of ghosts. For readers of slow-burn folk horror and The Revenant.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "16.99",
+   "store_price": null,
+   "pages": 84,
+   "isbn": "9798888963579",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/still-atmospheric-horror",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1707185048741-QK8IOP6Z1NI9J0GE7JRN/STL310227.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 111
+  },
+  {
+   "id": "ravage",
+   "title": "Ravage (Graphic Novel)",
+   "series": "Ravage",
+   "format": "Graphic novel",
+   "credits": "Written and drawn by Eli Powell.",
+   "lead": "Raw, savage, blood-soaked horror from Eli Powell.",
+   "pitch": "",
+   "themes": "graphic splatter horror in detailed black-and-white ink, mature readers only. For readers of Berserk and extreme horror comics.",
+   "genres": [
+    "horror"
+   ],
+   "retail": "19.99",
+   "store_price": null,
+   "pages": 90,
+   "isbn": "9798887572253",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/ravage",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1683591227280-GEUFFP0PDRP87J1RQUZJ/STL262315.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 112
+  },
+  {
+   "id": "keepsakers",
+   "title": "The Keepsakers (Graphic Novel)",
+   "series": "The Keepsakers",
+   "format": "Graphic novel",
+   "credits": "Written and drawn by Tayson Martindale.",
+   "lead": "A double-sized, 240-plus-page graphic novel about letting go, and holding on.",
+   "pitch": "",
+   "themes": "stuffed animals that protect children from nightmares, grief and letting go, all-ages dark fantasy. For readers of The Velveteen Rabbit, Coraline and Bone.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "22.99",
+   "store_price": null,
+   "pages": null,
+   "isbn": "9798887572277",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/keepsakers",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1683591116603-U8J2C56SQHDK0JENSJN9/STL259418.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 113
+  },
+  {
+   "id": "kitchen-witch",
+   "title": "Kitchen Witch (Graphic Novel)",
+   "series": "Kitchen Witch",
+   "format": "Graphic novel",
+   "credits": "Written by Steve Orlando. Art by Olivia Pelaez.",
+   "lead": "A Manhattan kitchen becomes a fantasy realm.",
+   "pitch": "",
+   "themes": "a restaurant kitchen that becomes an enchanted fantasy world, all-ages adventure. For readers of Ratatouille, Narnia and Amulet.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "15.00",
+   "store_price": null,
+   "pages": 120,
+   "isbn": "9781636259642",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/kitchen-witch",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1645491149528-DXQ16RX0WF5OMB37GZNR/Kitchen-witch-INV.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 114
+  },
+  {
+   "id": "recall-wordless-sci-fi-comic",
+   "title": "Recall (Wordless Graphic Novel)",
+   "series": "Recall",
+   "format": "Graphic novel",
+   "credits": "Written by Kevin Miller. Art by Danijel Zezelj. Cover by Michael Nelsen.",
+   "lead": "A wordless graphic novel inspired by the Betty and Barney Hill abduction.",
+   "pitch": "",
+   "themes": "a wordless comic told entirely through art, UFO lights on a remote highway, the Betty and Barney Hill abduction. For readers of silent comics and alien abduction stories.",
+   "genres": [
+    "sci-fi",
+    "weird"
+   ],
+   "retail": "14.99",
+   "store_price": null,
+   "pages": null,
+   "isbn": "9798887572369",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/recall-wordless-sci-fi-comic",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1683590448669-NT47IUV9ESUTP8MJQ09B/STL245509.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 115
+  },
+  {
+   "id": "unknowncaller-thriller-comic",
+   "title": "Unknown Caller (Graphic Novel)",
+   "series": "Unknown Caller",
+   "format": "Graphic novel",
+   "credits": "Written by Kevin Miller. Art by Marco Perugini. Letters by Keith Gleason.",
+   "lead": "A psychological thriller from the creator of Recall.",
+   "pitch": "",
+   "themes": "a revenge story, a man back in his hometown, ghosts or the voices in his head. For readers of psychological thrillers that blur reality and psychosis.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "14.99",
+   "store_price": null,
+   "pages": null,
+   "isbn": "9798888963593",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/unknowncaller-thriller-comic",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1687388687116-LBNMQVPL75SZ8ZU8OXSI/STL273616-1.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 116
+  },
+  {
+   "id": "three-protectors-vol1-kung-fu-sci-fi",
+   "title": "Three Protectors Vol. 1",
+   "series": "Three Protectors",
+   "format": "Trade paperback",
+   "credits": "Written by Keith Foster. Art by Rory Smith, Mark Nosler and Lance Pilgrim.",
+   "lead": "Shaw Brothers kung fu meets cosmic odyssey.",
+   "pitch": "",
+   "themes": "kung fu martial arts in a sci-fi setting, Shaw Brothers action in space. For readers of Kung Fu Hustle and cosmic action comics.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "12.99",
+   "store_price": null,
+   "pages": 68,
+   "isbn": "9781636259710",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/three-protectors-vol1-kung-fu-sci-fi",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1683590318431-B68NXKDPENE47REEPN9S/STL223187.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 117
+  },
+  {
+   "id": "supernaut-collected-edition",
+   "title": "Supernaut: The Collected Edition",
+   "series": "Supernaut",
+   "format": "Trade paperback",
+   "credits": "Written and drawn by Michael David Nelsen.",
+   "lead": "Cosmic sci-fi.",
+   "pitch": "",
+   "themes": "cosmic sci-fi, an astronaut transformed by artifacts on the Moon, a heist to stop God. For readers of Kirby's cosmic books and Jodorowsky's The Incal.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "15.00",
+   "store_price": null,
+   "pages": 156,
+   "isbn": "9780615865935",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/supernaut-collected-edition",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1707680800036-8ISBD44M85KO088SWVKK/SUPERNAUT-INVADER.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 118
+  },
+  {
+   "id": "warped-vol-1",
+   "title": "Warped! Vol. 1",
+   "series": "Warped!",
+   "format": "Trade paperback",
+   "credits": "Written and drawn by Fernando Pinto.",
+   "lead": "Odd jobs across the galaxy to make rent on a two-bedroom spaceship.",
+   "pitch": "",
+   "themes": "sci-fi comedy, broke spaceship roommates taking odd jobs across the galaxy. For readers of Futurama, Rick and Morty and Hitchhiker's Guide.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "12.00",
+   "store_price": null,
+   "pages": 178,
+   "isbn": "9780999551493",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/warped-vol-1",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1707680744795-5G1KFY4Z4AEUBB641LE2/WarpedVol1final.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 119
+  },
+  {
+   "id": "a-boy-like-me-10th-anniversary-edition",
+   "title": "A Boy Like Me: 10th Anniversary Edition",
+   "series": "A Boy Like Me",
+   "format": "Paperback novel",
+   "credits": "Written by Jennie Wood. Cover by Sarah Pruski.",
+   "lead": "The 10th anniversary edition of Jennie Wood's coming-of-age novel.",
+   "pitch": "",
+   "themes": "a transgender boy growing up in a conservative Southern town, first love, standing up for who you are. A coming-of-age novel for readers of YA and LGBTQ fiction.",
+   "genres": [
+    "weird"
+   ],
+   "retail": "19.99",
+   "store_price": null,
+   "pages": null,
+   "isbn": "9798892697064",
+   "upc": "",
+   "lunar": [],
+   "covers": [],
+   "parts": [],
+   "foc": "",
+   "instore": "",
+   "store": "https://www.invadercomics.com/store/p/a-boy-like-me-10th-anniversary-edition",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/d5c43847-f5d8-4b47-a6a4-29ac88ab957e/IMG_20241017_105927.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal",
+    "ipg"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 120
+  },
+  {
+   "id": "invaderpresentsspaceminotaur",
+   "title": "Invader Comics Presents: Space Minotaur #1",
+   "series": "Space Minotaur",
+   "format": "Single issue",
+   "credits": "Written by Keith Foster. Art and cover by Rory Smith.",
+   "lead": "A retro sci-fi one-shot: the Minotaur did not die in the labyrinth.",
+   "pitch": "",
+   "themes": "Greek mythology reimagined as retro space adventure, a tokusatsu suit actor's memoir, all-ages sci-fi. For readers of Silver Age space comics and Ultraman.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "7.99",
+   "store_price": null,
+   "pages": 48,
+   "isbn": "",
+   "upc": "60887064211700111",
+   "lunar": [
+    "0226MP0931",
+    "0226MP0932",
+    "0226MP0933"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2026-03-16",
+   "instore": "2026-04-29",
+   "store": "https://www.invadercomics.com/store/p/invaderpresentsspaceminotaur",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0226MP0931.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 121
+  },
+  {
+   "id": "artillery1",
+   "title": "Artillery #1 (of 3)",
+   "series": "Artillery",
+   "format": "Single issue",
+   "credits": "Written, drawn and lettered by Jimmie Robinson.",
+   "lead": "Issue #1 of 3. \"A.I. stole your art. We're gonna steal it back!\"",
+   "pitch": "",
+   "themes": "an AI that steals human art, a heist crew of artists, creativity as a superpower.",
+   "genres": [
+    "sci-fi"
+   ],
+   "retail": "7.99",
+   "store_price": null,
+   "pages": 44,
+   "isbn": "",
+   "upc": "73238825974800111",
+   "lunar": [
+    "0725MP611"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2025-08-04",
+   "instore": "2025-10-15",
+   "store": "https://www.invadercomics.com/store/p/artillery1",
+   "cover": "https://media.lunardistribution.com/images/covers/large/0725MP611.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 122
+  },
+  {
+   "id": "donotdisturb1",
+   "title": "Do Not Disturb #1 (of 4)",
+   "series": "Do Not Disturb",
+   "format": "Single issue",
+   "credits": "Written by David R. Flores and Jarod Hunter Roe. Art by David R. Flores and Lorenzo Scaramella. Letters by Letter Squids. Cover by David R. Flores.",
+   "lead": "Issue #1 of 4: a mystery thriller with a supernatural twist, set inside the infamous Argyle Hotel.",
+   "pitch": "",
+   "themes": "a haunted hotel, a murdered private detective working his own case, time travel, supernatural noir. For readers of Twin Peaks, The Shining and detective comics with a ghost story inside.",
+   "genres": [
+    "horror",
+    "weird"
+   ],
+   "retail": "6.99",
+   "store_price": null,
+   "pages": 28,
+   "isbn": "",
+   "upc": "73238825944100111",
+   "lunar": [
+    "1025MP0808",
+    "1025MP0809"
+   ],
+   "covers": [],
+   "parts": [],
+   "foc": "2025-10-27",
+   "instore": "2026-01-28",
+   "store": "https://www.invadercomics.com/store/p/donotdisturb1",
+   "cover": "https://media.lunardistribution.com/images/covers/large/1025MP0808.jpg",
+   "direct": "in stock",
+   "channels": [
+    "lunar",
+    "universal"
+   ],
+   "note": "",
+   "sheet": null,
+   "order": 123
+  }
+ ]
+}
