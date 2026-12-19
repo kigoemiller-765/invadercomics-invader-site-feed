@@ -56,6 +56,8 @@ def validate(d):
             if not ISO.match(p.get('instore', '')): errs.append('%s: part %s instore' % (i, p.get('label')))
         if 'naughty list' in t.get('title', '').lower() and not t['title'].startswith('Invader Comics Presents: The Naughty List'):
             errs.append('%s: Naughty List must be titled "Invader Comics Presents: The Naughty List ..."' % i)
+        for k in ('isbn', 'isbn_shop'):
+            if t.get(k) and not re.match(r'^97[89]\d{10}$', t[k]): errs.append('%s: %s not a 13-digit ISBN' % (i, k))
         if t.get('sheet') and not t['sheet'].get('spec'): errs.append('%s: sheet without spec' % i)
     return errs
 

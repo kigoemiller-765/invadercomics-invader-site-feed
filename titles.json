@@ -888,9 +888,10 @@
     "universal",
     "ipg"
    ],
-   "note": "Comic shop edition at Lunar: ISBN 9798896607298",
+   "note": "",
    "sheet": null,
-   "order": 108
+   "order": 108,
+   "isbn_shop": "9798896607298"
   },
   {
    "id": "deaths-immortal-hunter-collected-shorts",
@@ -925,9 +926,10 @@
     "universal",
     "ipg"
    ],
-   "note": "Comic shop edition at Lunar: ISBN 9798896607281",
+   "note": "",
    "sheet": null,
-   "order": 109
+   "order": 109,
+   "isbn_shop": "9798896607281"
   },
   {
    "id": "first-wave-anthology-sampler",

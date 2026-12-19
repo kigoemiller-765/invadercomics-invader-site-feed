@@ -70,7 +70,8 @@
   }
   function ids(t) {
     var x = [];
-    if (t.isbn) x.push('ISBN ' + t.isbn);
+    if (t.isbn) x.push((t.isbn_shop ? 'ISBN (bookstores, IPG) ' : 'ISBN ') + t.isbn);
+    if (t.isbn_shop) x.push('ISBN (comic shops, Lunar) ' + t.isbn_shop);
     if (t.upc) x.push('UPC ' + t.upc);
     if (t.lunar && t.lunar.length) x.push('Lunar ' + t.lunar.join(', '));
     if (t.pages) x.push(t.pages + ' pages');
@@ -96,7 +97,7 @@
   }
   function row(t, today) {
     var ph = rank(t, today)[0];
-    var idcell = [t.isbn ? 'ISBN ' + t.isbn : '', t.upc ? 'UPC ' + t.upc : '', t.lunar && t.lunar.length ? 'Lunar ' + t.lunar[0] : '', t.note && /No ISBN/.test(t.note) ? t.note : ''].filter(Boolean).join(' / ');
+    var idcell = [t.isbn ? (t.isbn_shop ? 'ISBN ' + t.isbn + ' (bookstores)' : 'ISBN ' + t.isbn) : '', t.isbn_shop ? 'ISBN ' + t.isbn_shop + ' (comic shops)' : '', t.upc ? 'UPC ' + t.upc : '', t.lunar && t.lunar.length ? 'Lunar ' + t.lunar[0] : '', t.note && /No ISBN/.test(t.note) ? t.note : ''].filter(Boolean).join(' / ');
     var direct = /sold out/i.test(t.direct) ? 'Sold out at Invader; reprint follows demand' : (t.direct === 'in stock' ? 'In stock' : t.direct.charAt(0).toUpperCase() + t.direct.slice(1));
     return '<tr><td class="t"><a href="' + esc(t.store) + '">' + esc(t.title) + '</a><div class="c">' + esc(t.credits) + '</div>' +
       (ph < 3 && t.instore ? '<div class="s">' + esc(status(t, today)) + '</div>' : '') + '</td>' +
@@ -126,7 +127,7 @@
     var url = SITE + '/retailer-catalog';
     var items = (data.titles || []).map(function (t, i) {
       var it = { '@type': t.isbn ? 'Book' : 'Product', name: t.title, url: t.store };
-      if (t.isbn) { it.isbn = t.isbn; it.bookFormat = 'https://schema.org/Paperback'; }
+      if (t.isbn) { it.isbn = t.isbn; it.bookFormat = 'https://schema.org/Paperback'; if (t.isbn_shop) it.identifier = [t.isbn, t.isbn_shop]; }
       else if (t.lunar && t.lunar.length) it.sku = t.lunar[0];
       it.offers = { '@type': 'Offer', price: t.retail, priceCurrency: 'USD' };
       return { '@type': 'ListItem', position: i + 1, item: it };
