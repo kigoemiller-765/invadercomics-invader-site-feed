@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "campaign": {
     "state": "none",
     "title": "THE DIGGER: EYES OF THE DEVIL",
@@ -61,12 +61,12 @@
     {
       "t": "THE DIGGER: EYES OF THE DEVIL TP",
       "d": "mar 31",
-      "u": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil"
+      "u": "https://www.invadercomics.com/store/p/the-digger-eyes-of-the-devil-tp"
     },
     {
       "t": "FATHER FIGURE #1",
       "d": "mar 31",
-      "u": "https://www.lunardistribution.com/home/search?term=father%20figure"
+      "u": "https://www.invadercomics.com/store/p/father-figure-1"
     }
   ],
   "grid": [
@@ -106,7 +106,7 @@
       "date": "FOC Feb 1 · in shops Mar 31 · $22.99",
       "color": "magenta",
       "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
-      "link": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil",
+      "link": "https://www.invadercomics.com/store/p/the-digger-eyes-of-the-devil-tp",
       "source": "cover :: lunar 0127MP1053",
       "activity": "2026-12-18"
     },
@@ -128,7 +128,7 @@
       ],
       "color": "magenta",
       "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1057.jpg",
-      "link": "https://www.lunardistribution.com/home/search?term=father%20figure",
+      "link": "https://www.invadercomics.com/store/p/father-figure-1",
       "source": "cover :: lunar 0127MP1057",
       "activity": "2026-12-18",
       "date": "FOC Feb 8 · in shops Mar 31 · $7.99"
@@ -344,8 +344,8 @@
       "date": "FOC Feb 8 · in shops Mar 31 · $7.99 · 48pg double-size (1 of 4)",
       "color": "magenta",
       "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1057.jpg",
-      "link": "https://www.lunardistribution.com/home/search?term=father%20figure",
-      "cta": "FOC FEB 8 - ORDER VIA LUNAR ↗",
+      "link": "https://www.invadercomics.com/store/p/father-figure-1",
+      "cta": "PREORDER AT THE INVADER STORE ↗",
       "source": "cover :: lunar 0127MP1057",
       "desc": "Raising a kid is hard. Planning a heist is harder. A millennial dad and the kleptomaniac son he just learned he has cross the Midwest robbing morally bankrupt millionaires to save their struggling Ohio hometown. A new four-issue series from Tom Breyfogle and Juan Romera, opening with a 48-page double-size issue.",
       "activity": "2026-12-18"
@@ -370,8 +370,8 @@
       "date": "FOC Feb 1 · in shops Mar 31 · $22.99 · 128pg TP (collects #1-4)",
       "color": "magenta",
       "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
-      "link": "https://www.lunardistribution.com/home/search?term=digger%20eyes%20of%20the%20devil",
-      "cta": "FOC FEB 1 - ORDER VIA LUNAR ↗",
+      "link": "https://www.invadercomics.com/store/p/the-digger-eyes-of-the-devil-tp",
+      "cta": "PREORDER AT THE INVADER STORE ↗",
       "source": "cover :: lunar 0127MP1053",
       "desc": "T.S. Luther and Sam Gudilin's sold-out pulp horror miniseries, an evil Indiana Jones adventure, collected into a single trade paperback. Funded on Kickstarter in December 2026; comic shops order through Lunar by February 1.",
       "activity": "2026-12-18"
