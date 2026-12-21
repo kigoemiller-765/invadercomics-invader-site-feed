@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "d": "2026-09-18",
@@ -778,6 +778,34 @@
       "title": "American Nature Comic News Extravaganza #7",
       "url": "https://americannaturecomics.substack.com/p/american-nature-comic-news-extravaganza-739",
       "q": "Newsletter spotlight on T.S. Luther's The Digger from new publisher Invader Comics, with issue 4 due in July."
+    },
+    {
+      "d": "2026-12-20",
+      "outlet": "Comic Bastards",
+      "title": "Invader Comics Opens Orders for Father Figure #1 as The Naughty List #1 Hits Shops December 23",
+      "url": "https://comicbastards.com/comics/invader-comics-opens-orders-for-father-figure-1-as-the-naughty-list-1-hits-shops-december-23",
+      "q": "Press release rundown of Invader's next five books, from the December 23 debut of Invader Comics Presents: The Naughty List #1 to Father Figure #1 in March."
+    },
+    {
+      "d": "2026-08-24",
+      "outlet": "Smash Pages",
+      "title": "Can't Wait for Wednesday | DC plants a 'Bad Seed' in this week's comics",
+      "url": "https://smashpages.net/2026/08/24/cant-wait-for-wednesday-dc-plants-a-bad-seed-in-this-weeks-comics/",
+      "q": "JK Parkin's weekly new release column lists This Land Is Old and Dark #1 from Invader Comics."
+    },
+    {
+      "d": "2026-02-02",
+      "outlet": "Comic Book Yeti",
+      "title": "Spelunking the Solicits for April 2026 Releases",
+      "url": "https://www.comicbookyeti.com/post/spelunking-the-solicits-for-april-2026-releases",
+      "q": "\"It is such an entertaining series,\" the column says in picking The Digger #3 from the April solicitations."
+    },
+    {
+      "d": "2024-10-26",
+      "outlet": "Comic Watch",
+      "title": "Comic Watch Presents: KrowdFunder Korner - October 26, 2024",
+      "url": "https://comic-watch.com/news/comic-watch-presents-krowdfunder-korner-october-26-2024",
+      "q": "Crowdfunding roundup featuring Marco Fontanili's illustrated history Behind the Horror and Death: Nosferatu."
     }
   ]
 }
