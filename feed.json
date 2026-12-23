@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "campaign": {
     "state": "none",
     "title": "THE DIGGER: EYES OF THE DEVIL",
@@ -14,13 +14,13 @@
   },
   "ticker": [
     ">> THE INVASION HAS BEGUN!",
+    "OUT NOW: INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
     "OUT NOW: NOSFERATU: BEHIND THE HORROR AND DEATH TP",
     "OUT NOW: FIELD GUIDE TO LEGENDARY CREATURES #1",
     "OUT NOW: FIRST WAVE TP VOL 02",
     "OUT NOW: THIS LAND IS OLD AND DARK #2",
     "OUT NOW: THE WITCHMASTER OF NORWAY TP",
     "OUT NOW: DEVIL'S CLASS #1",
-    "COMING: INVADER COMICS PRESENTS: THE NAUGHTY LIST #1 :: DEC 23",
     "COMING: THIS LAND IS OLD AND DARK #3 :: JAN 20",
     "COMING: EVOCATION #1 :: FOC JAN 4 :: IN SHOPS FEB 24",
     "COMING: THE DIGGER: EYES OF THE DEVIL TP :: FOC FEB 1 :: IN SHOPS MAR 31",
@@ -28,6 +28,11 @@
     "PROTECT. YOUR. SHELVES."
   ],
   "terminal": [
+    {
+      "t": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
+      "d": "out now",
+      "u": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list"
+    },
     {
       "t": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
       "d": "out now",
@@ -42,11 +47,6 @@
       "t": "FIRST WAVE TP VOL 02",
       "d": "out now",
       "u": "https://www.invadercomics.com/store/p/first-wave-vol-2"
-    },
-    {
-      "t": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
-      "d": "dec 23",
-      "u": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list"
     },
     {
       "t": "THIS LAND IS OLD AND DARK #3",
@@ -134,23 +134,6 @@
       "date": "FOC Feb 8 · in shops Mar 31 · $7.99"
     },
     {
-      "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
-      "creators": [
-        {
-          "n": "shawn lewis"
-        },
-        {
-          "n": "ben perkins"
-        }
-      ],
-      "date": "in shops Dec 23 · $5.99",
-      "color": "yellow",
-      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
-      "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
-      "source": "cover :: lunar 1026MP1017",
-      "activity": "2026-10-26"
-    },
-    {
       "title": "THIS LAND IS OLD AND DARK #3",
       "creators": [
         {
@@ -168,6 +151,23 @@
       "link": "https://www.invadercomics.com/store/p/this-land-is-old-and-dark-3",
       "source": "cover :: lunar 1026MP1036",
       "activity": "2026-11-02"
+    },
+    {
+      "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
+      "creators": [
+        {
+          "n": "shawn lewis"
+        },
+        {
+          "n": "ben perkins"
+        }
+      ],
+      "date": "out now · released Dec 23 · $5.99",
+      "color": "yellow",
+      "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
+      "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
+      "source": "cover :: lunar 1026MP1017",
+      "activity": "2026-12-23"
     },
     {
       "title": "NOSFERATU: BEHIND THE HORROR AND DEATH TP",
@@ -428,7 +428,7 @@
       "activity": "2026-11-02"
     },
     {
-      "section": "incoming",
+      "section": "out",
       "title": "INVADER COMICS PRESENTS: THE NAUGHTY LIST #1",
       "genres": [
         "horror"
@@ -441,14 +441,14 @@
           "n": "ben perkins"
         }
       ],
-      "date": "in shops Dec 23 · $5.99 · 32pg (1 of 4)",
+      "date": "out now · released Dec 23 · $5.99 · 32pg (1 of 4)",
       "color": "yellow",
       "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
       "link": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
-      "cta": "PREORDER AT THE INVADER STORE ↗",
+      "cta": "BUY AT THE INVADER STORE ↗",
       "source": "cover :: lunar 1026MP1017",
       "desc": "A massacre at the North Pole, and Santa takes the fall. Locked in an asylum for the mythologically insane, he is the only one who can hunt down the deranged holiday icons loosed by a jailbreak. Written by Shawn Lewis with art by Ben Perkins, from Invader's Gory Books line.",
-      "activity": "2026-10-26"
+      "activity": "2026-12-23"
     },
     {
       "section": "out",
