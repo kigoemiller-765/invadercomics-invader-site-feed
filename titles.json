@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-24",
  "about": "Invader Comics print titles, one record per store listing. Pages compute FOC / coming / out now from foc and instore (YYYY-MM-DD, US Eastern). Edit with titles_tool.py.",
  "titles": [
   {
@@ -28,7 +28,7 @@
    "foc": "2026-11-02",
    "instore": "2026-12-23",
    "store": "https://www.invadercomics.com/store/p/invader-comics-presents-the-naughty-list",
-   "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1017.jpg",
+   "cover": "https://cdn.jsdelivr.net/gh/kigoemiller-765/invadercomics-invader-site-feed@main/covers/1026MP1017.jpg",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -96,7 +96,7 @@
    "foc": "2026-11-02",
    "instore": "2027-01-20",
    "store": "https://www.invadercomics.com/store/p/mijwr8xpfjhu1q964jp1xqpesvq09c",
-   "cover": "https://media.lunardistribution.com/images/covers/large/1026MP1036.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/5e42df75-f772-4d6a-ba50-1886bb511901/01-cover-1026MP1036.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -146,7 +146,7 @@
    "foc": "2027-01-04",
    "instore": "2027-02-24",
    "store": "https://www.invadercomics.com/store/p/evocation-1",
-   "cover": "https://media.lunardistribution.com/images/covers/large/1226MP0956.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/c8a3a17d-0931-418b-8b6c-5a3e6a732f6e/01-cover-1226MP0956.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -184,7 +184,7 @@
    "foc": "2027-02-01",
    "instore": "2027-03-31",
    "store": "https://www.invadercomics.com/store/p/the-digger-eyes-of-the-devil-tp",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1053.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/d7274094-49af-4bbc-abe6-b89d68598c89/The+Digger+Eyes+of+the+Devil+TP+cover+0127MP1053.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -241,7 +241,7 @@
    "foc": "2027-02-08",
    "instore": "2027-03-31",
    "store": "https://www.invadercomics.com/store/p/father-figure-1",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0127MP1057.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/b17bef68-054a-465f-be62-c1246c841fd0/Father+Figure+1+Cover+A+Daniel+Hillyard+0127MP1057.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -319,7 +319,7 @@
    "foc": "2026-09-28",
    "instore": "2026-12-09",
    "store": "https://www.invadercomics.com/store/p/invader-comics-field-guide-to-legendary-creatures-vol-1-the-northeast",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0978.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/34529964-b1eb-4c5b-8d1c-20ad8f2cf78c/INVADER+-NORTHEAST+P1.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -357,7 +357,7 @@
    "foc": "2026-10-05",
    "instore": "2026-11-25",
    "store": "https://www.invadercomics.com/store/p/first-wave-vol-2",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0926MP0979.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/1d2b49c6-f22d-4f9c-b336-9045c9f39e25/01-cover-0926MP0979.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -448,7 +448,7 @@
    "foc": "2026-07-27",
    "instore": "2026-10-07",
    "store": "https://www.invadercomics.com/store/p/devils-class-cvr-a",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0726MP1066.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/a6643e5e-8855-4653-96b4-d3f72a196bde/Devil%27s+Class+-+78503495779600111.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -518,7 +518,7 @@
    "foc": "2026-06-29",
    "instore": "2026-08-26",
    "store": "https://www.invadercomics.com/store/p/the-digger-issue-1",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0626MP8002.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/bdab1548-9ca7-4a73-8d63-a96c46dd35b4/02-cover-the-digger-1-second-printing.jpg?format=750w",
    "direct": "second printings in stock",
    "channels": [
     "lunar",
@@ -570,7 +570,7 @@
    "foc": "2026-04-06",
    "instore": "2026-06-03",
    "store": "https://www.invadercomics.com/store/p/devilintheherd",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0326MP0870.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/8b57b0df-6851-4c2c-ba77-15e36784f6d1/01-cover-0326MP0870x.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -608,7 +608,7 @@
    "foc": "2026-07-06",
    "instore": "2026-09-02",
    "store": "https://www.invadercomics.com/store/p/bbovfjqts1zihk64v3n7r6s1imhtke",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0626MP0928.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/4367ceed-5501-4b84-b366-3d584a3c0cc1/9798896607052+Cvr+A.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -881,7 +881,7 @@
    "foc": "2025-09-29",
    "instore": "2025-12-03",
    "store": "https://www.invadercomics.com/store/p/animals-outbreak-volume-one-zombie-comics",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0925MP0813.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/fdf4feca-261c-4b09-acec-ac9fc23bc279/01-cover-0925MP0813.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -919,7 +919,7 @@
    "foc": "2025-09-29",
    "instore": "2025-12-03",
    "store": "https://www.invadercomics.com/store/p/deaths-immortal-hunter-collected-shorts",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0925MP0826.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/dc9c261f-8ead-4f2c-9bbe-9a7415dd1be2/FINAL_DIH_1-3_FULL_FOR_DIGITAL_020225_COMPRESSED-1.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -956,7 +956,7 @@
    "foc": "2026-01-12",
    "instore": "2026-03-18",
    "store": "https://www.invadercomics.com/store/p/first-wave-anthology-sampler",
-   "cover": "https://media.lunardistribution.com/images/covers/large/1225MP0855.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/9d5b9421-4f72-418b-bec7-4105f686e6e0/FIRST+WAVE.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -1336,7 +1336,7 @@
    "foc": "2026-03-16",
    "instore": "2026-04-29",
    "store": "https://www.invadercomics.com/store/p/invaderpresentsspaceminotaur",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0226MP0931.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/84af85a7-987a-430e-9ee2-318b130dba3a/01-cover-0226MP0931.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -1371,7 +1371,7 @@
    "foc": "2025-08-04",
    "instore": "2025-10-15",
    "store": "https://www.invadercomics.com/store/p/artillery1",
-   "cover": "https://media.lunardistribution.com/images/covers/large/0725MP611.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/ac81dc58-d51e-43e8-b31c-7ada710a533c/01-cover-0725MP611.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",
@@ -1408,7 +1408,7 @@
    "foc": "2025-10-27",
    "instore": "2026-01-28",
    "store": "https://www.invadercomics.com/store/p/donotdisturb1",
-   "cover": "https://media.lunardistribution.com/images/covers/large/1025MP0808.jpg",
+   "cover": "https://images.squarespace-cdn.com/content/v1/61d3b988d4d786087dbcddaf/85a80202-6890-491f-9331-8861e612e71a/01-cover-1025MP0808.jpg?format=750w",
    "direct": "in stock",
    "channels": [
     "lunar",

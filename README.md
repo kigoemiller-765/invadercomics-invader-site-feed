@@ -11,3 +11,6 @@ Data feed for the Invader Comics site (invadercomics.com).
 - `js/iv-catalog.js`: the catalog renderer, loaded by the live page from jsDelivr and used by `tools/bake_catalog.js`
   to bake the static copy that crawlers read.
 - `previews/`: preview page images.
+- `covers/`, `js/iv-covers.js`: Invader-hosted covers. Never link media.lunardistribution.com images in feed.json, titles.json,
+  pages or emails (their image server went down 2026-12-24 and blanked covers site-wide). Use the store listing's image URL
+  (images.squarespace-cdn.com ... ?format=750w) or a file in `covers/`.

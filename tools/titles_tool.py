@@ -106,7 +106,7 @@ def template(code, sid, pull):
     rec = dict(id=sid, title='', series='', format='Single issue' if r.get('upc') else 'Trade paperback', credits='', lead='', pitch='', themes='',
                genres=[], retail=str(r.get('retail', '')), store_price=None, pages=int(r['pages']) if r.get('pages') else None,
                isbn=r.get('isbn', '') or '', upc=r.get('upc', '') or '', lunar=[code], covers=[], parts=[], foc=iso(r.get('foc')), instore=iso(r.get('instore')),
-               store='https://www.invadercomics.com/store/p/' + sid, cover='https://media.lunardistribution.com/images/covers/large/%s.jpg' % code,
+               store='https://www.invadercomics.com/store/p/' + sid, cover='FILL IN: store listing image URL (images.squarespace-cdn.com ... ?format=750w), never a Lunar image URL',
                direct='in stock', channels=['lunar', 'universal'], note='', sheet=dict(order=50, spec=''), order=50)
     print(json.dumps(rec, indent=1, ensure_ascii=False))
     print('# Lunar says:', r.get('title', ''), '|', r.get('creators', ''))
